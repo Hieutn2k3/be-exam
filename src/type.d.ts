@@ -6,7 +6,7 @@ declare global {
       user?: {
         id: string
         email: string
-        role: 'user' | 'admin'
+        role: 'user' | 'admin' | 'super_admin'
         idToken: string
         iat: number
         exp: number

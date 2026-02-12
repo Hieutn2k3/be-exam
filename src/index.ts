@@ -6,6 +6,7 @@ import { envConfig } from '~/config/env'
 import { connectMongoDB } from '~/connect/mongodb'
 import { usersRouter } from '~/routes/users.route'
 import { AuthRoutes } from '~/routes/auth.route'
+import { ClassRoutes } from '~/routes/class.route'
 import cookieParser from 'cookie-parser'
 
 const app = express()
@@ -44,7 +45,7 @@ connectMongoDB(envConfig.MONGODB_URI)
 // connect to DB
 
 // Routes
-const routes = [usersRouter, AuthRoutes]
+const routes = [usersRouter, AuthRoutes, ClassRoutes]
 app.use('/api', ...routes)
 
 app.listen(port, () => {
